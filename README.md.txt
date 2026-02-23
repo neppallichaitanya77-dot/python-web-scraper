@@ -1,18 +1,22 @@
 # Python Web Scraper
 
-## Description
-This project extracts book titles and prices from books.toscrape.com using Python.
+This project is a simple web scraper built using Python.
 
 ## Technologies Used
 - Python
 - Requests
 - BeautifulSoup
 - Pandas
+- Git & GitHub
 
 ## Features
-- Extracts structured data
-- Saves to CSV file
-- Includes error handling
+- Scrapes book titles and prices
+- Saves data into CSV file
+- Clean and structured code
 
 ## How to Run
-python web_scraper.py
+1. Install required packages:
+   pip install requests beautifulsoup4 pandas
+
+2. Run the script:
+   python web_scraper.py
